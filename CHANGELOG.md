@@ -9,6 +9,7 @@
 - Free browser checker at acasintelligence.com/verify (nothing is uploaded).
 - User guide: new "Stamp before you post" and "Can it be faked?" pages.
 - Receipts stay compatible: 1.0 can verify 1.1 stamps.
+- **Something is hidden in Sonic DNA.** "The strand remembers what you play." Find it and claim a numbered artifact at genesis.acasintelligence.com.
 
 ## 1.0.0 (2026-12-12)
 First public release. Free.
